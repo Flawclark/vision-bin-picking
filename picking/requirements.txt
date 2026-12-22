@@ -1,0 +1,8 @@
+# Phase 2 adds only MuJoCo on top of the Phase 1 venv (Python 3.11).
+# PyBullet has no Windows wheels for Python 3.11, so the robot cell uses MuJoCo instead.
+mujoco==3.9.0
+numpy
+opencv-python
+trimesh
+ultralytics>=8.3.0
+open3d==0.20.0

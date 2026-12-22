@@ -1,0 +1,16 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+# data, models and outputs (downloaded or generated)
+data/
+runs/
+*.pt
+results_*/
+picking/results/
+picking/assets/
+picking/sim_parts/*.stl
+detection/results_bop/
+*.log
+*.mp4
+!docs/img/*.gif

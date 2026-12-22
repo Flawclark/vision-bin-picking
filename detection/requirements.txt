@@ -1,0 +1,9 @@
+# Phase 1: synthetic data + YOLO training
+# Install PyTorch with CUDA FIRST (see README), then: pip install -r requirements.txt
+blenderproc==2.8.0       # synthetic data generator (downloads its own Blender on first run)
+ultralytics>=8.3.0       # YOLO11 / YOLO26 training (same stack you used for car damage)
+opencv-python>=4.8       # mask -> polygon conversion
+numpy>=1.24
+pyyaml>=6.0
+tqdm>=4.65
+trimesh>=4.0             # only for importing your own NX/STL parts
